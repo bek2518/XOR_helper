@@ -14,8 +14,8 @@ Helpful for CTF challenges and cryptographic exercises.
 ## 🧩 Installation
 
 ```bash
-git clone https://github.com/bek2518/xor-helper.git
-cd xor-helper
+git clone https://github.com/bek2518/XOR_helper.git
+cd XOR_helper
 pip install colorama
 chmod +x xor_helper.py
 ```
